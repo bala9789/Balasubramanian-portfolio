@@ -70,7 +70,7 @@ export function Projects() {
     {
       title: "Loopin Chat Platform UI/UX",
       link: "https://loopin-forum.netlify.app/",
-      image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1935",
+      image: "https://media.istockphoto.com/id/1937352224/vector/dynamic-vector-illustration-of-a-live-chat-service-concept-with-colorful-speech-bubbles.jpg?s=170667a&w=0&k=20&c=h24oX4KU_amlzCx73kQrjsVubX1iPNyUfrCx4mQo-3Y=",
       problemLabel: "Project Highlights",
       problem: "Built a seamless chat platform for users to connect instantly.\nEnabled easy service sharing, boosting collaboration and visibility.\nClean and intuitive navigation for effortless user experience.\nResponsive design ensures smooth access across desktop and mobile.\nIntegrated notifications to keep users informed and engaged.",
       process: [
